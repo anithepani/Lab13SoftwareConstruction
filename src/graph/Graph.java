@@ -13,7 +13,7 @@ import java.util.Set;
  * Edges are directed and have a positive weight of type {@code int}.
  *
  * <p>PS2 instructions: this is a required ADT interface.
- * You MUST NOT change the specifications or type signatures of any methods.
+ * You MUST NOT change the specifications or add additional methods.
  *
  * @param <L> type of vertex labels in this graph, must be immutable
  */
@@ -76,7 +76,7 @@ public interface Graph<L> {
      * Get the source vertices with directed edges to a target vertex and the
      * weights of those edges.
      *
-     * @param target a target vertex
+     * @param target a label
      * @return a map where the key set is the set of labels of vertices such
      *         that this graph includes an edge from that vertex to target, and
      *         the value for each key is the (nonzero) weight of the edge from
@@ -88,7 +88,7 @@ public interface Graph<L> {
      * Get the target vertices with directed edges from a source vertex and the
      * weights of those edges.
      *
-     * @param source a source vertex
+     * @param source a label
      * @return a map where the key set is the set of labels of vertices such
      *         that this graph includes an edge from source to that vertex, and
      *         the value for each key is the (nonzero) weight of the edge from
